@@ -1,0 +1,20 @@
+# Core UI
+streamlit>=1.35.0
+
+# LLM
+groq>=0.9.0
+
+# Embeddings (local, no API key needed)
+sentence-transformers>=3.0.0
+
+# Vector store
+faiss-cpu>=1.8.0
+
+# PDF parsing
+pypdf>=4.0.0
+
+# Web search
+tavily-python>=0.3.0
+
+# Numerical
+numpy>=1.26.0
